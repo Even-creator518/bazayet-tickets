@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ансамбль «Баязет» — концерт в Кропоткине 6 декабря · Билеты</title>
+<meta name="description" content="Концерт ансамбля «Баязет» 6 декабря в 16:00, РДК Кропоткин, ул. Красная, 164. Билеты 500 ₽ — онлайн и в кассе.">
+<meta property="og:title" content="Ансамбль «Баязет» в Кропоткине — 6 декабря, 16:00">
+<meta property="og:description" content="РДК, ул. Красная, 164. Билеты 500 ₽.">
+<meta property="og:image" content="assets/hero.jpg">
+<style>
+  :root{
+    --bg:#140f0d; --bg2:#1d1613; --card:#241b17; --line:#3a2d26;
+    --text:#f4ead8; --muted:#bfae95; --gold:#e2c27d; --red:#b8262f; --red2:#d23a43;
+    --free:#e2c27d; --taken:#4a3b33;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  a{color:var(--gold)}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.2;margin:0 0 .5em}
+  h2{font-size:clamp(26px,4vw,36px);color:var(--gold)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+
+  /* Hero */
+  .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:url(assets/hero.jpg) center 30%/cover no-repeat;filter:saturate(1.1)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,15,13,.75) 0%,rgba(20,15,13,.2) 60%),linear-gradient(180deg,rgba(20,15,13,.3) 0%,rgba(20,15,13,.5) 45%,var(--bg) 100%)}
+  .hero .wrap{position:relative;z-index:1;padding-bottom:48px;width:100%}
+  .logo{width:min(420px,80vw);height:auto;display:block;margin-bottom:18px;filter:drop-shadow(0 2px 12px rgba(0,0,0,.6))}
+  .when{font-family:Georgia,serif;font-size:clamp(30px,6vw,54px);margin:0 0 6px}
+  .when span{color:var(--gold)}
+  .where{font-size:clamp(17px,2.4vw,21px);color:var(--text);opacity:.92;margin:0 0 26px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 28px;border-radius:12px;font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer;transition:transform .1s,background .2s}
+  .btn:active{transform:scale(.98)}
+  .btn-main{background:var(--red);color:#fff;box-shadow:0 6px 24px rgba(184,38,47,.35)}
+  .btn-main:hover{background:var(--red2)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:var(--text);border:1px solid rgba(255,255,255,.25)}
+  .price{font-size:18px;color:var(--muted)}
+  .price b{color:var(--text);font-size:22px}
+  .left{margin-top:18px;color:var(--gold);font-weight:600}
+
+  /* Info */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card .k{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+  .card .v{font-size:20px;font-weight:700;margin-top:4px}
+  .about p{max-width:720px;color:var(--text)}
+  video{width:100%;border-radius:14px;background:#000;display:block;margin-top:22px}
+
+  /* Hall */
+  .hall-wrap{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 0 22px;margin-top:20px}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;padding:0 18px 14px;color:var(--muted);font-size:15px}
+  .legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 18px}
+  .hall{min-width:760px;margin:0 auto;width:max-content}
+  .stage{margin:0 auto 22px;width:60%;text-align:center;padding:8px;border-radius:0 0 40px 40px;background:linear-gradient(180deg,#5a4637,#3a2d26);color:var(--gold);letter-spacing:.3em;font-weight:700;font-size:14px}
+  .r{display:flex;align-items:center;gap:6px;margin:3px 0}
+  .r.gap-after{margin-bottom:16px}
+  .rl{width:34px;text-align:center;color:var(--muted);font-size:12px;flex:none}
+  .blocks{flex:1;display:flex;justify-content:center;gap:18px}
+  .b{display:flex;gap:3px}
+  .s{width:24px;height:24px;border-radius:6px 6px 4px 4px;border:0;font-size:10px;font-weight:700;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;background:var(--free);color:#3b2a17}
+  .s.t{background:var(--taken);color:#7a675a;cursor:default}
+  .s.c{background:transparent;border:1px dashed #3a2d26;color:transparent;cursor:default}
+  .s.sel{background:var(--red2);color:#fff;outline:2px solid #fff}
+  .hint{color:var(--muted);font-size:14px;padding:12px 18px 0}
+  .pick{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:10;max-width:560px;margin:0 auto;background:#2b201b;border:1px solid var(--gold);border-radius:16px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  .pick.on{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .pick .t1{font-weight:700;font-size:18px}
+  .pick .t2{color:var(--muted);font-size:14px}
+  .pick .x{background:none;border:0;color:var(--muted);font-size:26px;cursor:pointer;line-height:1}
+
+  /* Steps */
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px;position:relative}
+  ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .note{color:var(--muted);font-size:15px;margin-top:18px}
+  footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);font-size:14px}
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px;background:rgba(20,15,13,.94);border-top:1px solid var(--line);display:none}
+  .sticky .btn{width:100%;padding:14px}
+  @media (max-width:700px){ .sticky.on{display:block} section{padding:44px 0} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="assets/logo.png" alt="Ансамбль «Баязет»">
+    <p class="when">6 декабря · <span>16:00</span></p>
+    <p class="where">Кропоткин · Районный Дом культуры · ул. Красная, 164</p>
+    <div class="cta">
+      <a class="btn btn-main buy" href="#buy">Купить билет</a>
+      <span class="price">Билет — <b>500 ₽</b></span>
+    </div>
+    <p class="left" id="left"></p>
+  </div>
+</header>
+
+<section class="about">
+  <div class="wrap">
+    <h2>Яркий, душевный концерт</h2>
+    <p>Ансамбль «Баязет» — казачьи и народные песни, любимые мелодии и живой звук. Участники передач «Песни от всей души», «Ну-ка, все вместе!» и «Играй, гармонь!».</p>
+    <p>Подарите себе и близким вечер настоящих эмоций, любимых песен и отличного настроения!</p>
+    <div class="grid" style="margin-top:22px">
+      <div class="card"><div class="k">Когда</div><div class="v">6 декабря, воскресенье, 16:00</div></div>
+      <div class="card"><div class="k">Где</div><div class="v">РДК, г. Кропоткин, ул. Красная, 164</div></div>
+      <div class="card"><div class="k">Стоимость</div><div class="v">500 ₽, места по схеме</div></div>
+    </div>
+    <video src="assets/promo.mp4" poster="assets/poster.jpg" controls preload="none" playsinline></video>
+  </div>
+</section>
+
+<section id="hall">
+  <div class="wrap">
+    <h2>Схема зала</h2>
+    <p>Выберите свободное место — и купите билет онлайн или по телефону кассы.</p>
+    <div class="hall-wrap">
+      <div class="legend">
+        <span><i style="background:var(--free)"></i>Свободно</span>
+        <span><i style="background:var(--taken)"></i>Занято</span>
+        <span><i style="border:1px dashed #5a4637"></i>Нет продажи</span>
+      </div>
+      <div class="scroll"><div class="hall" id="hallMap"><div class="stage">СЦЕНА</div></div></div>
+      <p class="hint" id="upd"></p>
+    </div>
+  </div>
+</section>
+
+<section id="buy">
+  <div class="wrap">
+    <h2>Как купить билет</h2>
+    <ol class="steps" id="steps"></ol>
+    <div class="cta" style="margin-top:24px">
+      <a class="btn btn-main buy" href="#buy">Купить билет онлайн</a>
+      <a class="btn btn-ghost" id="call" href="#">Позвонить в кассу</a>
+    </div>
+    <p class="note">Электронный билет приходит на почту сразу после оплаты — покажите его на входе с телефона или распечатайте.</p>
+  </div>
+</section>
+
+<section id="place">
+  <div class="wrap">
+    <h2>Как добраться</h2>
+    <p>Районный Дом культуры, г. Кропоткин, ул. Красная, 164.</p>
+    <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9A%D1%80%D0%BE%D0%BF%D0%BE%D1%82%D0%BA%D0%B8%D0%BD%2C%20%D1%83%D0%BB.%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%2C%20164">Открыть на Яндекс Картах</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Касса: <a id="phoneFoot" href="#"></a><br>
+    Ансамбль «Баязет» · Кропоткин, 6 декабря 2026
+  </div>
+</footer>
+
+<div class="pick" id="pick">
+  <div><div class="t1" id="pickT"></div><div class="t2">500 ₽</div></div>
+  <div style="display:flex;gap:10px;align-items:center">
+    <a class="btn btn-main buy" href="#buy" style="padding:12px 20px;font-size:16px">Купить</a>
+    <button class="x" id="pickX" aria-label="Закрыть">×</button>
+  </div>
+</div>
+<div class="sticky" id="sticky"><a class="btn btn-main buy" href="#buy">Купить билет · 500 ₽</a></div>
+
+<script src="hall.js"></script>
+<script>
+(function(){
+  var C = window.CONCERT, H = window.HALL, T = window.TAKEN || {};
+  var online = !!C.qticketsUrl;
+
+  // Кнопки покупки
+  document.querySelectorAll('.buy').forEach(function(a){
+    if (online){ a.href = C.qticketsUrl; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.href = '#buy'; }
+  });
+  var tel = 'tel:' + C.phone;
+  document.getElementById('call').href = tel;
+  var pf = document.getElementById('phoneFoot'); pf.href = tel; pf.textContent = C.phoneText;
+
+  // Шаги покупки
+  var steps = online
+    ? ['Нажмите «Купить билет» и выберите место на схеме.', 'Оплатите картой или через СБП.', 'Билет придёт на e-mail — покажите его на входе.']
+    : ['Выберите свободное место на схеме зала.', 'Позвоните в кассу: <a href="'+tel+'">'+C.phoneText+'</a> — место забронируют.', 'Выкупите билет в кассе РДК до начала концерта.'];
+  document.getElementById('steps').innerHTML = steps.map(function(s){return '<li>'+s+'</li>';}).join('');
+
+  // Схема зала
+  var map = document.getElementById('hallMap'), free = 0;
+  H.forEach(function(r){
+    var taken = {}; (T[r.row]||[]).forEach(function(n){taken[n]=1;});
+    var row = document.createElement('div'); row.className = 'r' + (r.row===9?' gap-after':'');
+    var lab = '<div class="rl">'+r.row+'</div>';
+    var html = lab + '<div class="blocks">';
+    r.blocks.forEach(function(b){
+      html += '<div class="b">';
+      for (var n=b[0]; n>=b[1]; n--){
+        if (r.closed) html += '<span class="s c"></span>';
+        else if (taken[n]) html += '<span class="s t" title="Ряд '+r.row+', место '+n+' — занято">'+n+'</span>';
+        else { free++; html += '<button class="s" data-r="'+r.row+'" data-n="'+n+'" title="Ряд '+r.row+', место '+n+'">'+n+'</button>'; }
+      }
+      html += '</div>';
+    });
+    row.innerHTML = html + '</div>' + lab;
+    map.appendChild(row);
+  });
+  document.getElementById('upd').textContent = 'Наличие мест обновлено ' + C.updated + '. Точную информацию уточняйте ' + (online ? 'при покупке онлайн.' : 'в кассе.');
+  document.getElementById('left').textContent = 'Осталось ' + free + ' мест';
+
+  // Выбор места
+  var pick = document.getElementById('pick'), sel = null;
+  map.addEventListener('click', function(e){
+    var b = e.target.closest('button.s'); if (!b) return;
+    if (sel) sel.classList.remove('sel');
+    sel = b; b.classList.add('sel');
+    document.getElementById('pickT').textContent = 'Ряд ' + b.dataset.r + ', место ' + b.dataset.n;
+    pick.classList.add('on');
+  });
+  document.getElementById('pickX').onclick = function(){ pick.classList.remove('on'); if (sel) sel.classList.remove('sel'); sel=null; };
+  pick.querySelector('.buy').addEventListener('click', function(){ if(!online) pick.classList.remove('on'); });
+
+  // Липкая кнопка на телефоне после первого экрана
+  var st = document.getElementById('sticky');
+  window.addEventListener('scroll', function(){
+    st.classList.toggle('on', window.scrollY > window.innerHeight*0.8 && !pick.classList.contains('on'));
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
